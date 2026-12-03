@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795087151170,
+  "lastUpdate": 1796312268177,
   "repoUrl": "https://github.com/ansys/pyacp",
   "entries": {
     "PyACP benchmarks": [
@@ -44076,6 +44076,128 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.00031198483714855123",
             "extra": "mean: 42.3195898333546 msec\nrounds: 24"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "214123248+pyansys-automation@users.noreply.github.com",
+            "name": "PyAnsys Automation bot",
+            "username": "pyansys-automation"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "43b0023357ffaecfcb39684d0e218a403447b652",
+          "message": "ci: Freeze hook versions in the ``.pre-commit-config.yaml`` file (#1064)\n\nFroze the hook versions in the .pre-commit-config.yaml file",
+          "timestamp": "2026-12-03T16:31:08+01:00",
+          "tree_id": "d852848d4094ee668c4e7fad9e4d8569c9fdf031",
+          "url": "https://github.com/ansys/pyacp/commit/43b0023357ffaecfcb39684d0e218a403447b652"
+        },
+        "date": 1796312256604,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/benchmarks/test_class40.py::test_class40[delay=0ms, rate=1000000.0kbit]",
+            "value": 11.200215545908451,
+            "unit": "iter/sec",
+            "range": "stddev: 0.004631085380482297",
+            "extra": "mean: 89.2839959999975 msec\nrounds: 10"
+          },
+          {
+            "name": "tests/benchmarks/test_class40.py::test_class40[delay=1ms, rate=1000000.0kbit]",
+            "value": 3.0007041962586065,
+            "unit": "iter/sec",
+            "range": "stddev: 0.003617799008257639",
+            "extra": "mean: 333.2551076666732 msec\nrounds: 3"
+          },
+          {
+            "name": "tests/benchmarks/test_class40.py::test_class40[delay=10ms, rate=1000000.0kbit]",
+            "value": 0.3975717040715235,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 2.5152695470000026 sec\nrounds: 1"
+          },
+          {
+            "name": "tests/benchmarks/test_class40.py::test_class40[delay=100ms, rate=1000000.0kbit]",
+            "value": 0.041133970161860586,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 24.310806762999988 sec\nrounds: 1"
+          },
+          {
+            "name": "tests/benchmarks/test_class40.py::test_class40[delay=0ms, rate=10000.0kbit]",
+            "value": 2.30719941358247,
+            "unit": "iter/sec",
+            "range": "stddev: 0.01768237273009184",
+            "extra": "mean: 433.425907666674 msec\nrounds: 3"
+          },
+          {
+            "name": "tests/benchmarks/test_class40.py::test_class40[delay=0ms, rate=1000.0kbit]",
+            "value": 0.28646674554121654,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 3.490806579000008 sec\nrounds: 1"
+          },
+          {
+            "name": "tests/benchmarks/test_class40.py::test_class40[delay=0ms, rate=100.0kbit]",
+            "value": 0.0292438538099891,
+            "unit": "iter/sec",
+            "range": "stddev: 0",
+            "extra": "mean: 34.19521949799997 sec\nrounds: 1"
+          },
+          {
+            "name": "tests/benchmarks/test_create.py::test_create_modeling_group[delay=0ms, rate=1000000.0kbit]",
+            "value": 1657.990092678028,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0003277099266186541",
+            "extra": "mean: 603.1399128475939 usec\nrounds: 2662"
+          },
+          {
+            "name": "tests/benchmarks/test_create.py::test_create_modeling_group[delay=1ms, rate=1000000.0kbit]",
+            "value": 419.6782403754057,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0002455022817468522",
+            "extra": "mean: 2.3827778135590054 msec\nrounds: 413"
+          },
+          {
+            "name": "tests/benchmarks/test_create.py::test_create_modeling_group[delay=10ms, rate=1000000.0kbit]",
+            "value": 49.19096064820318,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000022582984855514346",
+            "extra": "mean: 20.328938220004602 msec\nrounds: 50"
+          },
+          {
+            "name": "tests/benchmarks/test_create.py::test_create_modeling_group[delay=100ms, rate=1000000.0kbit]",
+            "value": 4.990938198070227,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000012940860312318011",
+            "extra": "mean: 200.36313019998033 msec\nrounds: 5"
+          },
+          {
+            "name": "tests/benchmarks/test_create.py::test_create_modeling_group[delay=0ms, rate=10000.0kbit]",
+            "value": 1156.5585745947528,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000944314379582885",
+            "extra": "mean: 864.634115354158 usec\nrounds: 1283"
+          },
+          {
+            "name": "tests/benchmarks/test_create.py::test_create_modeling_group[delay=0ms, rate=1000.0kbit]",
+            "value": 226.02174574475833,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000036019388832442944",
+            "extra": "mean: 4.424353049326852 msec\nrounds: 223"
+          },
+          {
+            "name": "tests/benchmarks/test_create.py::test_create_modeling_group[delay=0ms, rate=100.0kbit]",
+            "value": 24.09440910391755,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000042852427222542",
+            "extra": "mean: 41.50340419999793 msec\nrounds: 25"
           }
         ]
       }
